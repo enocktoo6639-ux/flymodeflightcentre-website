@@ -1,0 +1,2016 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10243E">
+<meta name="description" content="FLYMODE FLIGHT CENTRE corporate website privacy policy and information handling practices for application development and ICT enquiries.">
+<link rel="canonical" href="https://flymodeflightcentre.site/privacy-policy.html">
+<title>Privacy Policy | FLYMODE FLIGHT CENTRE</title>
+
+<style>
+:root {
+    --navy: #10243E;
+    --navy-deep: #091A2E;
+    --blue: #0077B6;
+    --blue-dark: #005B90;
+    --teal: #00B8A9;
+    --white: #FFFFFF;
+    --background: #F3F8FC;
+    --silver: #E2ECF5;
+    --text: #253B52;
+    --muted: #60748A;
+    --border: #DCE6EF;
+    --shadow: 0 18px 50px rgba(16,36,62,.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1240px,91%);
+    margin: auto;
+}
+
+.topbar {
+    background: var(--navy-deep);
+    color: #BDD1E5;
+    padding: 9px 0;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.topbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    display: inline-block;
+    border-radius: 50%;
+    background: var(--teal);
+    margin-right: 8px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.brand-logo {
+    width: 49px;
+    height: 49px;
+    flex-shrink: 0;
+}
+
+.brand-title {
+    font-size: 21px;
+    line-height: 1.1;
+    color: var(--navy);
+    letter-spacing: 2px;
+    font-weight: 900;
+}
+
+.brand-subtitle {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--blue);
+    margin-top: 5px;
+}
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 20px;
+    border-radius: 8px;
+    background: var(--navy);
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    transition: background .25s;
+}
+
+.back-button:hover {
+    background: var(--blue);
+}
+
+.draft-notice {
+    padding: 12px 20px;
+    background: #FFF7E7;
+    color: #77591E;
+    text-align: center;
+    font-size: 12px;
+    border-bottom: 1px solid #EAD9B7;
+}
+
+/* PRIVACY HERO */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 85px 0;
+    background:
+        radial-gradient(circle at 85% 30%,#CFEAF4,transparent 45%),
+        linear-gradient(125deg,#FFFFFF,#F3F8FC 65%,#E2ECF5);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(16,36,62,.035) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(16,36,62,.035) 1px,transparent 1px);
+    background-size: 45px 45px;
+    mask-image: linear-gradient(90deg,transparent,black);
+}
+
+.hero-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 22px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 25px;
+    height: 3px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: var(--teal);
+}
+
+h1 {
+    color: var(--navy);
+    font-size: clamp(42px,5.5vw,75px);
+    font-weight: 800;
+    letter-spacing: -2.8px;
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+.gradient-text {
+    background: linear-gradient(110deg,#0077B6,#008E91);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 620px;
+    font-size: 16px;
+}
+
+.date-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    border: 1px solid #B8D5E8;
+    background: rgba(255,255,255,.8);
+    border-radius: 30px;
+    padding: 9px 17px;
+    color: var(--blue-dark);
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 24px;
+}
+
+/* SECURITY ILLUSTRATION */
+
+.security-visual {
+    position: relative;
+    padding: 25px;
+}
+
+.security-visual svg {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    margin: auto;
+    overflow: visible;
+}
+
+.orbit {
+    transform-origin: 220px 190px;
+    animation: rotate 45s linear infinite;
+}
+
+.floating {
+    animation: float 6s ease-in-out infinite;
+}
+
+.pulse {
+    animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes rotate {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-9px); }
+}
+
+@keyframes pulse {
+    0%,100% { opacity: .5; }
+    50% { opacity: 1; }
+}
+
+/* INFORMATION STRIP */
+
+.privacy-strip {
+    background: var(--navy);
+    color: white;
+}
+
+.strip-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.strip-item {
+    padding: 24px 15px;
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,.12);
+}
+
+.strip-item:last-child {
+    border-right: none;
+}
+
+.strip-item strong {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+.strip-item span {
+    color: #B8CEE0;
+    font-size: 11px;
+}
+
+/* POLICY LAYOUT */
+
+.policy-layout {
+    display: grid;
+    grid-template-columns: 285px minmax(0,1fr);
+    gap: 35px;
+    align-items: start;
+    padding: 60px 0 85px;
+}
+
+.sidebar {
+    position: sticky;
+    top: 108px;
+    max-height: calc(100vh - 130px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #B4CDDF transparent;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 18px;
+    box-shadow: var(--shadow);
+}
+
+.sidebar-heading {
+    color: var(--navy);
+    font-size: 15px;
+    font-weight: 800;
+    padding: 0 10px 17px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 11px;
+}
+
+.sidebar nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 12px;
+    color: var(--muted);
+    transition: background .2s,color .2s;
+}
+
+.sidebar nav a span {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #EAF4FA;
+    color: var(--blue-dark);
+}
+
+.sidebar-bottom {
+    padding: 15px 10px 0;
+    margin-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.policy-content {
+    min-width: 0;
+}
+
+.policy-section {
+    position: relative;
+    background: white;
+    padding: 33px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(16,36,62,.025);
+    scroll-margin-top: 110px;
+}
+
+.policy-section::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    right: 30px;
+    top: 0;
+    height: 2px;
+    background: linear-gradient(90deg,transparent,#A5D9E2,transparent);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.section-number {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #E4F3FA;
+    color: var(--blue);
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.policy-section h2 {
+    color: var(--navy);
+    font-size: 23px;
+    line-height: 1.35;
+    letter-spacing: -.4px;
+}
+
+.policy-section h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin: 20px 0 10px;
+}
+
+.policy-section p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.policy-section p:last-child {
+    margin-bottom: 0;
+}
+
+.policy-section strong {
+    color: var(--navy);
+}
+
+.policy-section ul {
+    list-style: none;
+    margin: 12px 0 18px;
+}
+
+.policy-section li {
+    position: relative;
+    padding: 6px 0 6px 20px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.policy-section li::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--teal);
+}
+
+.inline-link {
+    color: var(--blue-dark);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+}
+
+.information-box {
+    background: #F0F7FB;
+    padding: 20px;
+    border: 1px solid #D2E5F0;
+    border-left: 3px solid var(--blue);
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.information-box p {
+    color: #435D73;
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact-card {
+    background:
+        radial-gradient(circle at 100% 0%,#D2EDF3,transparent 65%),
+        #F3F8FC;
+    border: 1px solid #CFDFEC;
+    border-radius: 13px;
+    padding: 25px;
+    margin-top: 22px;
+}
+
+.contact-card h3 {
+    color: var(--navy);
+    font-size: 22px;
+    margin: 0 0 20px;
+}
+
+.contact-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted);
+    margin: 15px 0 5px;
+}
+
+.contact-value {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--navy);
+    overflow-wrap: anywhere;
+}
+
+.contact-value a {
+    color: var(--blue-dark);
+}
+
+.contact-note {
+    padding-top: 17px;
+    margin-top: 23px;
+    border-top: 1px solid var(--border);
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue);
+    color: white;
+    border-radius: 8px;
+    padding: 12px 22px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 15px;
+    transition: background .25s;
+}
+
+.button:hover {
+    background: var(--blue-dark);
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy-deep);
+    color: #B6CADD;
+    padding: 45px 0 25px;
+}
+
+footer .brand-title {
+    color: white;
+}
+
+footer .brand-subtitle {
+    color: #77C9E0;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding-bottom: 30px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: #65E2D2;
+}
+
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-top: 1px solid rgba(255,255,255,.12);
+    padding-top: 23px;
+    font-size: 11px;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    z-index: 50;
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    background: var(--navy);
+    color: white;
+    border-radius: 10px;
+    font-size: 19px;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .2s,visibility .2s;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+a:focus-visible {
+    outline: 3px solid #008E91;
+    outline-offset: 4px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 900px) {
+
+    .hero-grid,
+    .policy-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .hero {
+        padding: 65px 0 35px;
+    }
+
+    .security-visual {
+        max-width: 360px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .policy-layout {
+        padding: 35px 0 60px;
+    }
+
+    .sidebar {
+        position: static;
+        max-height: none;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+
+    .topbar-inner {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .topbar-secondary {
+        display: none;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand-title {
+        font-size: 15px;
+    }
+
+    .brand-subtitle {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .brand-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .back-button {
+        font-size: 11px;
+        padding: 9px 12px;
+    }
+
+    h1 {
+        font-size: clamp(36px,10vw,52px);
+        letter-spacing: -1.5px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .strip-item {
+        padding: 18px 7px;
+    }
+
+    .strip-item strong {
+        font-size: 10px;
+    }
+
+    .strip-item span {
+        font-size: 9px;
+    }
+
+    .sidebar nav {
+        grid-template-columns: 1fr;
+    }
+
+    .policy-section {
+        padding: 23px;
+    }
+
+    .policy-section h2 {
+        font-size: 19px;
+    }
+
+    .section-number {
+        width: 36px;
+        height: 36px;
+    }
+
+    .contact-card {
+        padding: 19px;
+    }
+
+    .back-to-top {
+        bottom: 14px;
+        right: 14px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,*::before,*::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+</style>
+</head>
+
+<body id="top">
+
+<div class="topbar">
+
+    <div class="container topbar-inner">
+
+        <span>
+            <i class="status-dot"></i>
+            APPLICATION DEVELOPMENT &amp; ICT SOLUTIONS
+        </span>
+
+        <span class="topbar-secondary">
+            PRIVACY &bull; TRANSPARENCY &bull; RESPONSIBILITY
+        </span>
+
+    </div>
+
+</div>
+
+<header>
+
+    <div class="container navbar">
+
+        <a class="brand"
+           href="index.html"
+           aria-label="FLYMODE FLIGHT CENTRE homepage">
+
+            <svg class="brand-logo"
+                 viewBox="0 0 64 64"
+                 aria-hidden="true">
+
+                <rect width="64" height="64"
+                      rx="15" fill="#10243E"/>
+
+                <path d="M14 16H51L42 25H25L25 31H40L31 40H25V49H14Z"
+                      fill="#FFFFFF"/>
+
+                <path d="M43 29L53 19V35L43 45Z"
+                      fill="#00B8A9"/>
+
+            </svg>
+
+            <div>
+                <div class="brand-title">FLYMODE</div>
+                <div class="brand-subtitle">FLIGHT CENTRE</div>
+            </div>
+
+        </a>
+
+        <a class="back-button" href="index.html">
+            &larr; Back to Home
+        </a>
+
+    </div>
+
+</header>
+
+<div class="draft-notice">
+    Draft privacy notice — pending organization approval,
+    confirmation of information handling practices
+    and business contact arrangements.
+</div>
+
+<main>
+
+<!-- PRIVACY HERO -->
+
+<section class="hero">
+
+    <div class="container hero-grid">
+
+        <div>
+
+            <div class="eyebrow">
+                Privacy &amp; Data Protection
+            </div>
+
+            <h1>
+                Your information.
+                <span class="gradient-text">
+                    Our responsibility.
+                </span>
+            </h1>
+
+            <p class="hero-description">
+                This privacy notice describes the proposed
+                information handling arrangements for the
+                FLYMODE FLIGHT CENTRE corporate website
+                and business communications, with particular
+                consideration for application development
+                and information and communication technology.
+            </p>
+
+            <div class="date-label">
+                Draft prepared: December 3, 2026
+            </div>
+
+        </div>
+
+        <div class="security-visual" aria-hidden="true">
+
+            <svg viewBox="0 0 440 380"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+
+                    <linearGradient id="shieldGradient"
+                                    x1="0" y1="0" x2="1" y2="1">
+
+                        <stop offset="0" stop-color="#10243E"/>
+                        <stop offset="1" stop-color="#245879"/>
+
+                    </linearGradient>
+
+                    <linearGradient id="lockGradient"
+                                    x1="0" y1="0" x2="1" y2="1">
+
+                        <stop offset="0" stop-color="#0077B6"/>
+                        <stop offset="1" stop-color="#00B8A9"/>
+
+                    </linearGradient>
+
+                    <radialGradient id="glow">
+
+                        <stop offset="0"
+                              stop-color="#00B8A9"
+                              stop-opacity=".18"/>
+
+                        <stop offset="1"
+                              stop-color="#00B8A9"
+                              stop-opacity="0"/>
+
+                    </radialGradient>
+
+                </defs>
+
+                <circle cx="220" cy="190" r="185"
+                        fill="url(#glow)"/>
+
+                <g fill="none" stroke="#A6C6DD">
+
+                    <circle cx="220" cy="190" r="160"/>
+                    <circle cx="220" cy="190" r="120" opacity=".5"/>
+
+                </g>
+
+                <g class="orbit">
+
+                    <circle cx="220" cy="190" r="145"
+                            fill="none"
+                            stroke="#0077B6"
+                            stroke-dasharray="5 9"
+                            opacity=".55"/>
+
+                    <circle cx="220" cy="45" r="6"
+                            fill="#00B8A9"/>
+
+                    <circle cx="365" cy="190" r="5"
+                            fill="#0077B6"/>
+
+                    <circle cx="75" cy="190" r="5"
+                            fill="#0077B6"/>
+
+                </g>
+
+                <g fill="none"
+                   stroke="#8CB8D0"
+                   stroke-dasharray="4 5">
+
+                    <path d="M220 190L65 75"/>
+                    <path d="M220 190L375 75"/>
+                    <path d="M220 190L65 305"/>
+                    <path d="M220 190L375 305"/>
+
+                </g>
+
+                <g class="floating">
+
+                    <path d="M220 70L320 105V193
+                             C320 258 270 299 220 322
+                             C170 299 120 258 120 193V105Z"
+                          fill="url(#shieldGradient)"
+                          stroke="#0077B6"
+                          stroke-width="2"/>
+
+                    <path d="M220 90L300 119V193
+                             C300 245 263 281 220 301
+                             C177 281 140 245 140 193V119Z"
+                          fill="none"
+                          stroke="#65CDD0"
+                          stroke-opacity=".55"/>
+
+                    <rect x="177" y="175"
+                          width="86" height="71"
+                          rx="13"
+                          fill="url(#lockGradient)"/>
+
+                    <path d="M193 175V151
+                             A27 27 0 0 1 247 151V175"
+                          fill="none"
+                          stroke="#D8FAFA"
+                          stroke-width="8"
+                          stroke-linecap="round"/>
+
+                    <circle cx="220" cy="202" r="7"
+                            fill="#FFFFFF"/>
+
+                    <path d="M220 208V224"
+                          stroke="#FFFFFF"
+                          stroke-width="6"
+                          stroke-linecap="round"/>
+
+                </g>
+
+                <g fill="#FFFFFF"
+                   stroke="#B7D4E5">
+
+                    <rect x="22" y="41"
+                          width="86" height="67" rx="12"/>
+
+                    <rect x="332" y="41"
+                          width="86" height="67" rx="12"/>
+
+                    <rect x="22" y="272"
+                          width="86" height="67" rx="12"/>
+
+                    <rect x="332" y="272"
+                          width="86" height="67" rx="12"/>
+
+                </g>
+
+                <g fill="none"
+                   stroke="#0077B6"
+                   stroke-width="2"
+                   stroke-linecap="round"
+                   stroke-linejoin="round">
+
+                    <rect x="55" y="51"
+                          width="20" height="28" rx="4"/>
+
+                    <path d="M61 74h8"/>
+
+                    <ellipse cx="375" cy="56"
+                             rx="14" ry="6"/>
+
+                    <path d="M361 56v17
+                             c0 8 28 8 28 0V56
+                             M361 65c0 8 28 8 28 0"/>
+
+                    <rect x="50" y="284"
+                          width="30" height="23" rx="3"/>
+
+                    <path d="M57 311h16M65 307v4"/>
+
+                    <path d="M363 298l8 8 16-17"/>
+
+                </g>
+
+                <g font-family="Arial,sans-serif"
+                   font-size="10"
+                   font-weight="700"
+                   fill="#10243E"
+                   text-anchor="middle">
+
+                    <text x="65" y="94">MOBILE</text>
+                    <text x="375" y="94">DATA</text>
+                    <text x="65" y="326">SYSTEMS</text>
+                    <text x="375" y="326">PRIVACY</text>
+
+                </g>
+
+                <g class="pulse" fill="#00B8A9">
+
+                    <circle cx="114" cy="111" r="4"/>
+                    <circle cx="326" cy="111" r="4"/>
+                    <circle cx="114" cy="269" r="4"/>
+                    <circle cx="326" cy="269" r="4"/>
+
+                </g>
+
+            </svg>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRIVACY OVERVIEW -->
+
+<div class="privacy-strip">
+
+    <div class="container strip-grid">
+
+        <div class="strip-item">
+            <strong>Data Protection</strong>
+            <span>Responsible information handling</span>
+        </div>
+
+        <div class="strip-item">
+            <strong>Transparency</strong>
+            <span>Clear privacy information</span>
+        </div>
+
+        <div class="strip-item">
+            <strong>Individual Rights</strong>
+            <span>Privacy choices and enquiries</span>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- POLICY NAVIGATION -->
+
+<div class="container policy-layout">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-heading">
+            Privacy Policy Contents
+        </div>
+
+        <nav aria-label="Privacy policy sections">
+
+            <a href="#introduction"><span>01</span> Introduction</a>
+            <a href="#scope"><span>02</span> Scope of Policy</a>
+            <a href="#information"><span>03</span> Information Collected</a>
+            <a href="#usage"><span>04</span> Information Usage</a>
+            <a href="#legal"><span>05</span> Legal Basis</a>
+            <a href="#cookies"><span>06</span> Cookies &amp; Tracking</a>
+            <a href="#applications"><span>07</span> Mobile Applications</a>
+            <a href="#ict"><span>08</span> ICT Services</a>
+            <a href="#permissions"><span>09</span> Application Permissions</a>
+            <a href="#sharing"><span>10</span> Information Sharing</a>
+            <a href="#third-party"><span>11</span> Third-Party Services</a>
+            <a href="#retention"><span>12</span> Data Retention</a>
+            <a href="#security"><span>13</span> Data Security</a>
+            <a href="#rights"><span>14</span> Individual Rights</a>
+            <a href="#children"><span>15</span> Children's Privacy</a>
+            <a href="#transfers"><span>16</span> International Processing</a>
+            <a href="#changes"><span>17</span> Policy Updates</a>
+            <a href="#contact"><span>18</span> Contact Information</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            FLYMODE FLIGHT CENTRE<br>
+            Corporate Website Privacy Notice
+        </div>
+
+    </aside>
+
+    <article class="policy-content">
+
+        <!-- SECTION 01 -->
+
+        <section class="policy-section" id="introduction">
+
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <h2>Introduction</h2>
+            </div>
+
+            <p>
+                FLYMODE FLIGHT CENTRE recognizes the
+                importance of privacy, information security,
+                transparency and responsible technology practices.
+            </p>
+
+            <p>
+                This draft Privacy Policy describes the intended
+                approach to personal information associated
+                with the corporate website and proposed
+                business communication channels.
+            </p>
+
+            <p>
+                The proposed technology focus encompasses
+                mobile application development, software
+                engineering, ICT infrastructure, networking,
+                cloud solutions, information security and
+                technical support.
+            </p>
+
+            <p>
+                This notice is subject to confirmation and
+                approval before being adopted as the
+                organization's operative privacy policy.
+            </p>
+
+        </section>
+
+        <!-- SECTION 02 -->
+
+        <section class="policy-section" id="scope">
+
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <h2>Scope of This Privacy Policy</h2>
+            </div>
+
+            <p>
+                This notice is intended to apply to the
+                corporate website at:
+            </p>
+
+            <p>
+                <a class="inline-link"
+                   href="https://flymodeflightcentre.site/">
+                    https://flymodeflightcentre.site/
+                </a>
+            </p>
+
+            <p>
+                It also addresses information voluntarily
+                supplied through approved business
+                communication channels when those
+                channels become operational.
+            </p>
+
+            <p>
+                Individual mobile applications, software
+                products, client systems and ICT service
+                arrangements may require separate privacy
+                notices, agreements and data processing terms.
+            </p>
+
+        </section>
+
+        <!-- SECTION 03 -->
+
+        <section class="policy-section" id="information">
+
+            <div class="section-heading">
+                <span class="section-number">03</span>
+                <h2>Information We May Collect</h2>
+            </div>
+
+            <p>
+                The current corporate website is designed
+                as an informational resource. Its supplied
+                source code does not include registration
+                forms, account login systems or payment forms.
+            </p>
+
+            <h3>Information voluntarily provided</h3>
+
+            <ul>
+                <li>Names and email addresses supplied in correspondence.</li>
+                <li>Business and technology enquiries.</li>
+                <li>Application development requirements.</li>
+                <li>Technical support requests.</li>
+                <li>Information supplied during project discussions.</li>
+            </ul>
+
+            <h3>Technical information</h3>
+
+            <p>
+                Website infrastructure and service providers
+                may process technical information associated
+                with website access, including:
+            </p>
+
+            <ul>
+                <li>Internet Protocol (IP) addresses.</li>
+                <li>Browser and device information.</li>
+                <li>Website request and connection logs.</li>
+                <li>Technical diagnostic information.</li>
+            </ul>
+
+            <div class="information-box">
+                <p>
+                    Visitors should avoid sending passwords,
+                    authentication codes, financial credentials
+                    or unnecessary sensitive information
+                    through general business communications.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- SECTION 04 -->
+
+        <section class="policy-section" id="usage">
+
+            <div class="section-heading">
+                <span class="section-number">04</span>
+                <h2>How Information May Be Used</h2>
+            </div>
+
+            <p>
+                Depending on confirmed business activities
+                and applicable legal requirements, information
+                may be processed for purposes including:
+            </p>
+
+            <ul>
+                <li>Responding to business enquiries.</li>
+                <li>Understanding software development requirements.</li>
+                <li>Discussing application functionality and design.</li>
+                <li>Providing requested technology guidance.</li>
+                <li>Addressing ICT support requirements.</li>
+                <li>Maintaining website availability and security.</li>
+                <li>Investigating technical issues and misuse.</li>
+                <li>Complying with applicable legal obligations.</li>
+            </ul>
+
+            <p>
+                Information processing purposes must be
+                reviewed against the organization's actual
+                activities before this policy is finalized.
+            </p>
+
+        </section>
+
+        <!-- SECTION 05 -->
+
+        <section class="policy-section" id="legal">
+
+            <div class="section-heading">
+                <span class="section-number">05</span>
+                <h2>Legal Basis for Processing</h2>
+            </div>
+
+            <p>
+                Where applicable data protection legislation
+                requires a lawful basis for processing
+                personal information, relevant grounds
+                may include:
+            </p>
+
+            <ul>
+                <li>Consent, where required and validly provided.</li>
+                <li>Performance of a contract or requested pre-contractual steps.</li>
+                <li>Legitimate interests, subject to applicable individual rights.</li>
+                <li>Compliance with legal obligations.</li>
+            </ul>
+
+            <p>
+                The appropriate legal basis must be
+                determined for each relevant processing
+                activity and applicable jurisdiction.
+            </p>
+
+        </section>
+
+        <!-- SECTION 06 -->
+
+        <section class="policy-section" id="cookies">
+
+            <div class="section-heading">
+                <span class="section-number">06</span>
+                <h2>Cookies and Tracking Technologies</h2>
+            </div>
+
+            <p>
+                The supplied corporate website source code
+                does not intentionally install advertising
+                cookies, analytics cookies or tracking scripts.
+            </p>
+
+            <p>
+                Hosting providers, external websites and
+                browser services may independently process
+                technical information in accordance with
+                their respective privacy arrangements.
+            </p>
+
+            <p>
+                If analytics tools, advertising technologies,
+                cookies or additional tracking services are
+                introduced, the relevant privacy disclosures
+                and consent arrangements must be reviewed
+                before those technologies are deployed.
+            </p>
+
+        </section>
+
+        <!-- SECTION 07 -->
+
+        <section class="policy-section" id="applications">
+
+            <div class="section-heading">
+                <span class="section-number">07</span>
+                <h2>Mobile Applications and Software</h2>
+            </div>
+
+            <p>
+                The proposed application development
+                activities of FLYMODE FLIGHT CENTRE
+                include Android applications, iOS applications,
+                cross-platform software and related digital products.
+            </p>
+
+            <p>
+                Each application must have privacy disclosures
+                that accurately describe its own functionality,
+                permissions, third-party integrations and
+                information handling practices.
+            </p>
+
+            <p>
+                Depending on the individual application,
+                relevant disclosures may include:
+            </p>
+
+            <ul>
+                <li>Personal information and device information collected.</li>
+                <li>Application functionality and processing purposes.</li>
+                <li>User accounts and authentication systems.</li>
+                <li>Application permissions and access requirements.</li>
+                <li>Advertising, analytics and diagnostic services.</li>
+                <li>Third-party software development kits.</li>
+                <li>Information sharing and retention practices.</li>
+                <li>Account deletion and personal data deletion procedures.</li>
+                <li>Applicable children's privacy requirements.</li>
+            </ul>
+
+            <div class="information-box">
+                <p>
+                    <strong>Application-specific privacy:</strong>
+                    This corporate website notice is not
+                    a substitute for the privacy policy or
+                    data safety disclosures required for
+                    individual mobile applications.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- SECTION 08 -->
+
+        <section class="policy-section" id="ict">
+
+            <div class="section-heading">
+                <span class="section-number">08</span>
+                <h2>ICT Services and Client Information</h2>
+            </div>
+
+            <p>
+                Information and communication technology
+                services may involve different information
+                processing arrangements depending on
+                the nature and scope of an engagement.
+            </p>
+
+            <p>
+                Proposed ICT service areas include infrastructure
+                planning, networking, cloud integration,
+                technical assistance and software maintenance.
+            </p>
+
+            <p>
+                Where an actual client engagement involves
+                access to personal information or confidential
+                business systems, appropriate arrangements
+                should address:
+            </p>
+
+            <ul>
+                <li>Authorized access and defined processing purposes.</li>
+                <li>Confidentiality requirements.</li>
+                <li>Information security responsibilities.</li>
+                <li>Data minimization and retention arrangements.</li>
+                <li>Incident reporting responsibilities.</li>
+                <li>Return or deletion of information after an engagement.</li>
+            </ul>
+
+            <p>
+                Client-specific information processing must
+                be governed by appropriate agreements
+                and applicable legal requirements.
+            </p>
+
+        </section>
+
+        <!-- SECTION 09 -->
+
+        <section class="policy-section" id="permissions">
+
+            <div class="section-heading">
+                <span class="section-number">09</span>
+                <h2>Application Permissions</h2>
+            </div>
+
+            <p>
+                Mobile applications may require device
+                permissions to provide particular features.
+                Permission requirements must depend on
+                the actual functionality of each application.
+            </p>
+
+            <p>
+                Examples of permissions that may require
+                application-specific explanations include:
+            </p>
+
+            <ul>
+                <li>Internet and network connectivity.</li>
+                <li>Notifications.</li>
+                <li>Camera and microphone access.</li>
+                <li>Location information.</li>
+                <li>Media and file access.</li>
+            </ul>
+
+            <p>
+                These examples do not establish that any
+                current application collects this information
+                or requests these permissions.
+            </p>
+
+            <p>
+                Applications should request only access
+                necessary for their disclosed functionality
+                and follow applicable consent, platform and
+                data protection requirements.
+            </p>
+
+        </section>
+
+        <!-- SECTION 10 -->
+
+        <section class="policy-section" id="sharing">
+
+            <div class="section-heading">
+                <span class="section-number">10</span>
+                <h2>Information Sharing and Disclosure</h2>
+            </div>
+
+            <p>
+                Personal information may be processed by
+                service providers supporting website hosting,
+                business communications and authorized
+                technology operations.
+            </p>
+
+            <p>
+                Depending on actual business arrangements
+                and applicable law, information may also
+                be disclosed where necessary for:
+            </p>
+
+            <ul>
+                <li>Responding to requested services.</li>
+                <li>Supporting authorized project activities.</li>
+                <li>Maintaining website and system security.</li>
+                <li>Complying with valid legal obligations.</li>
+                <li>Responding to lawful requests from competent authorities.</li>
+                <li>Establishing, exercising or defending legal rights.</li>
+            </ul>
+
+            <p>
+                Actual sharing arrangements, service providers
+                and any commercial uses of personal information
+                must be confirmed before publication of the
+                final privacy policy.
+            </p>
+
+        </section>
+
+        <!-- SECTION 11 -->
+
+        <section class="policy-section" id="third-party">
+
+            <div class="section-heading">
+                <span class="section-number">11</span>
+                <h2>Third-Party Services and Links</h2>
+            </div>
+
+            <p>
+                The proposed corporate website infrastructure
+                uses GitHub Pages for website hosting and
+                Namecheap for domain-related services.
+            </p>
+
+            <p>
+                The proposed business email service is
+                Namecheap Private Email, subject to
+                mailbox creation and confirmation.
+            </p>
+
+            <p>
+                Further information concerning these
+                providers is available in their respective
+                privacy documentation:
+            </p>
+
+            <ul>
+
+                <li>
+                    <a class="inline-link"
+                       href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub General Privacy Statement
+                    </a>
+                </li>
+
+                <li>
+                    <a class="inline-link"
+                       href="https://www.namecheap.com/legal/general/privacy-policy/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Namecheap Privacy Policy
+                    </a>
+                </li>
+
+            </ul>
+
+            <p>
+                External services and websites may have
+                independent privacy policies and terms.
+                Visitors should review the relevant
+                documentation when using those services.
+            </p>
+
+        </section>
+
+        <!-- SECTION 12 -->
+
+        <section class="policy-section" id="retention">
+
+            <div class="section-heading">
+                <span class="section-number">12</span>
+                <h2>Data Retention and Deletion</h2>
+            </div>
+
+            <p>
+                Personal information retention arrangements
+                should reflect the purposes of processing,
+                operational requirements, contractual
+                responsibilities and applicable legislation.
+            </p>
+
+            <p>
+                Appropriate retention periods should be
+                established for relevant categories, including
+                business enquiries, technical support
+                correspondence and project-related information.
+            </p>
+
+            <p>
+                Service providers may retain operational
+                records and backups according to their
+                respective retention practices.
+            </p>
+
+            <p>
+                The organization's actual retention periods,
+                deletion processes and privacy request
+                arrangements remain subject to confirmation.
+            </p>
+
+        </section>
+
+        <!-- SECTION 13 -->
+
+        <section class="policy-section" id="security">
+
+            <div class="section-heading">
+                <span class="section-number">13</span>
+                <h2>Information Security</h2>
+            </div>
+
+            <p>
+                Responsible information security involves
+                appropriate technical and organizational
+                measures to reduce risks of unauthorized
+                access, disclosure, alteration and loss.
+            </p>
+
+            <p>
+                Relevant security considerations may include:
+            </p>
+
+            <ul>
+                <li>Encrypted website connections through HTTPS.</li>
+                <li>Appropriate authentication and access controls.</li>
+                <li>Software updates and security maintenance.</li>
+                <li>Secure application development practices.</li>
+                <li>Responsible information handling.</li>
+                <li>Backup and recovery arrangements where appropriate.</li>
+            </ul>
+
+            <p>
+                The actual implementation of these measures
+                must be confirmed for the website and any
+                relevant systems or services.
+            </p>
+
+            <p>
+                No internet transmission or electronic
+                storage system can be guaranteed to be
+                completely secure.
+            </p>
+
+        </section>
+
+        <!-- SECTION 14 -->
+
+        <section class="policy-section" id="rights">
+
+            <div class="section-heading">
+                <span class="section-number">14</span>
+                <h2>Individual Privacy Rights</h2>
+            </div>
+
+            <p>
+                Depending on applicable data protection
+                legislation and individual circumstances,
+                individuals may have rights including:
+            </p>
+
+            <ul>
+                <li>Accessing their personal information.</li>
+                <li>Requesting correction of inaccurate information.</li>
+                <li>Requesting deletion where legally applicable.</li>
+                <li>Objecting to certain processing activities.</li>
+                <li>Requesting restrictions on processing.</li>
+                <li>Requesting data portability where applicable.</li>
+                <li>Withdrawing consent where processing relies on consent.</li>
+                <li>Submitting complaints to an appropriate data protection authority.</li>
+            </ul>
+
+            <p>
+                Privacy request procedures and a monitored
+                contact channel must be established before
+                this policy is finalized.
+            </p>
+
+            <a class="button" href="#contact">
+                Privacy Contact Information &rarr;
+            </a>
+
+        </section>
+
+        <!-- SECTION 15 -->
+
+        <section class="policy-section" id="children">
+
+            <div class="section-heading">
+                <span class="section-number">15</span>
+                <h2>Children's Privacy</h2>
+            </div>
+
+            <p>
+                The corporate website is designed to
+                provide general business and technology
+                information and is not specifically designed
+                to collect personal information from children.
+            </p>
+
+            <p>
+                Any mobile applications or software products
+                intended for children or mixed-age audiences
+                must be assessed separately against applicable
+                children's privacy and platform requirements.
+            </p>
+
+            <p>
+                Appropriate procedures for parental enquiries,
+                consent and deletion requests must be
+                established where relevant.
+            </p>
+
+        </section>
+
+        <!-- SECTION 16 -->
+
+        <section class="policy-section" id="transfers">
+
+            <div class="section-heading">
+                <span class="section-number">16</span>
+                <h2>International Data Processing</h2>
+            </div>
+
+            <p>
+                Website hosting, email services and cloud
+                infrastructure providers may operate across
+                multiple countries and jurisdictions.
+            </p>
+
+            <p>
+                Information associated with website visits
+                or business communications may therefore
+                be processed outside an individual's
+                country of residence.
+            </p>
+
+            <p>
+                Applicable transfer requirements, processing
+                locations and safeguards must be assessed
+                according to the organization's actual
+                service arrangements and applicable law.
+            </p>
+
+        </section>
+
+        <!-- SECTION 17 -->
+
+        <section class="policy-section" id="changes">
+
+            <div class="section-heading">
+                <span class="section-number">17</span>
+                <h2>Changes to This Privacy Policy</h2>
+            </div>
+
+            <p>
+                This privacy notice may be revised to
+                reflect changes in website functionality,
+                business activities, service providers,
+                information handling arrangements or
+                applicable legal requirements.
+            </p>
+
+            <p>
+                Following formal approval, updated versions
+                should be published on this page with an
+                accurate revision date and appropriate
+                notification of material changes where required.
+            </p>
+
+        </section>
+
+        <!-- SECTION 18 -->
+
+        <section class="policy-section" id="contact">
+
+            <div class="section-heading">
+                <span class="section-number">18</span>
+                <h2>Contact Information</h2>
+            </div>
+
+            <p>
+                FLYMODE FLIGHT CENTRE is preparing its
+                corporate communication arrangements
+                for business enquiries, technical assistance
+                and privacy-related correspondence.
+            </p>
+
+            <div class="contact-card">
+
+                <div class="eyebrow">
+                    Corporate &amp; Privacy Contact
+                </div>
+
+                <h3>FLYMODE FLIGHT CENTRE</h3>
+
+                <div class="contact-label">
+                    Corporate website
+                </div>
+
+                <div class="contact-value">
+
+                    <a href="https://flymodeflightcentre.site/">
+                        flymodeflightcentre.site
+                    </a>
+
+                </div>
+
+                <div class="contact-label">
+                    Proposed business and privacy email
+                </div>
+
+                <div class="contact-value">
+                    contact@flymodeflightcentre.site
+                </div>
+
+                <div class="contact-label">
+                    Technology focus
+                </div>
+
+                <div class="contact-value">
+                    Application Development &amp; ICT Solutions
+                </div>
+
+                <div class="contact-note">
+
+                    <p>
+                        The proposed email address is
+                        pending mailbox creation and testing.
+                        It should not be used to submit
+                        personal information until its
+                        availability has been confirmed.
+                    </p>
+
+                </div>
+
+                <a class="button" href="index.html#contact">
+                    Visit Corporate Contact Page &rarr;
+                </a>
+
+            </div>
+
+        </section>
+
+    </article>
+
+</div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-top">
+
+            <a class="brand" href="index.html">
+
+                <svg class="brand-logo"
+                     viewBox="0 0 64 64"
+                     aria-hidden="true">
+
+                    <rect width="64" height="64"
+                          rx="15" fill="#173B59"/>
+
+                    <path d="M14 16H51L42 25H25L25 31H40L31 40H25V49H14Z"
+                          fill="#FFFFFF"/>
+
+                    <path d="M43 29L53 19V35L43 45Z"
+                          fill="#00B8A9"/>
+
+                </svg>
+
+                <div>
+                    <div class="brand-title">FLYMODE</div>
+                    <div class="brand-subtitle">FLIGHT CENTRE</div>
+                </div>
+
+            </a>
+
+            <nav class="footer-links"
+                 aria-label="Footer navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="index.html#about">About Us</a>
+
+                <a href="index.html#services">Services</a>
+
+                <a href="index.html#solutions">ICT Solutions</a>
+
+                <a href="privacy-policy.html"
+                   aria-current="page">
+                    Privacy Policy
+                </a>
+
+                <a href="index.html#contact">
+                    Contact
+                </a>
+
+            </nav>
+
+        </div>
+
+        <div class="copyright">
+
+            <span>
+                &copy; <span id="year">2026</span>
+                FLYMODE FLIGHT CENTRE. All rights reserved.
+            </span>
+
+            <span>
+                Privacy &bull; Transparency &bull; Responsibility
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<a href="#top"
+   class="back-to-top"
+   id="backToTop"
+   aria-label="Back to top">
+    &uarr;
+</a>
+
+<script>
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+const backToTop =
+    document.getElementById("backToTop");
+
+function updateBackToTop() {
+    backToTop.classList.toggle(
+        "visible",
+        window.scrollY > 500
+    );
+}
+
+window.addEventListener(
+    "scroll",
+    updateBackToTop,
+    { passive: true }
+);
+
+updateBackToTop();
+
+const sections =
+    document.querySelectorAll(".policy-section");
+
+const navigationLinks =
+    document.querySelectorAll(".sidebar nav a");
+
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                navigationLinks.forEach(link => {
+
+                    const active =
+                        link.getAttribute("href") ===
+                        "#" + entry.target.id;
+
+                    link.classList.toggle("active",active);
+
+                    if (active) {
+                        link.setAttribute("aria-current","location");
+                    } else {
+                        link.removeAttribute("aria-current");
+                    }
+
+                });
+
+            }
+
+        });
+
+    },{
+        rootMargin: "-115px 0px -65% 0px",
+        threshold: 0
+    });
+
+    sections.forEach(section => {
+        observer.observe(section);
+    });
+}
+
+</script>
+
+</body>
+</html>
