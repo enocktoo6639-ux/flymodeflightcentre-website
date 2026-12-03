@@ -5,1238 +5,1254 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#10243E">
-<meta name="description" content="FLYMODE FLIGHT CENTRE — Application development, software engineering and integrated ICT solutions.">
+<meta name="description" content="FLYMODE FLIGHT CENTRE — Mobile application development, software engineering, ICT infrastructure, cloud solutions, information security and technical support.">
 <link rel="canonical" href="https://flymodeflightcentre.site/">
 <title>FLYMODE FLIGHT CENTRE | Application Development & ICT Solutions</title>
 
 <style>
 :root {
-    --navy: #10243E;
-    --navy-deep: #091A2E;
-    --blue: #0077B6;
-    --blue-dark: #005B90;
-    --teal: #00B8A9;
-    --white: #FFFFFF;
-    --background: #F3F8FC;
-    --silver: #E2ECF5;
-    --text: #253B52;
-    --muted: #60748A;
-    --border: #DCE6EF;
-    --shadow: 0 18px 50px rgba(16,36,62,.08);
+    --navy:#10243E;
+    --navy-deep:#091A2E;
+    --blue:#0077B6;
+    --blue-dark:#005B90;
+    --teal:#00B8A9;
+    --white:#FFFFFF;
+    --background:#F3F8FC;
+    --silver:#E2ECF5;
+    --text:#253B52;
+    --muted:#60748A;
+    --border:#DCE6EF;
+    --shadow:0 18px 50px rgba(16,36,62,.08);
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+    scroll-behavior:smooth;
 }
 
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    background: var(--white);
-    color: var(--text);
-    line-height: 1.75;
-    overflow-x: hidden;
+    font-family:"Segoe UI",Arial,sans-serif;
+    background:var(--white);
+    color:var(--text);
+    line-height:1.75;
+    overflow-x:hidden;
 }
 
 a {
-    color: inherit;
-    text-decoration: none;
+    color:inherit;
+    text-decoration:none;
 }
 
 button {
-    font: inherit;
+    font:inherit;
 }
 
 .container {
-    width: min(1240px, 91%);
-    margin: auto;
+    width:min(1240px,91%);
+    margin:auto;
 }
 
-section {
-    scroll-margin-top: 100px;
+section,article[id] {
+    scroll-margin-top:110px;
 }
 
 .topbar {
-    background: var(--navy-deep);
-    color: #BDD1E5;
-    padding: 9px 0;
-    font-size: 11px;
-    letter-spacing: 1px;
+    background:var(--navy-deep);
+    color:#BDD1E5;
+    padding:9px 0;
+    font-size:11px;
+    letter-spacing:1px;
 }
 
 .topbar-inner {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
 }
 
 .status-dot {
-    width: 7px;
-    height: 7px;
-    display: inline-block;
-    border-radius: 50%;
-    background: var(--teal);
-    margin-right: 8px;
+    width:7px;
+    height:7px;
+    display:inline-block;
+    border-radius:50%;
+    background:var(--teal);
+    margin-right:8px;
 }
 
 header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(255,255,255,.97);
-    backdrop-filter: blur(20px);
-    border-bottom: 1px solid var(--border);
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(255,255,255,.97);
+    backdrop-filter:blur(20px);
+    border-bottom:1px solid var(--border);
 }
 
 .navbar {
-    min-height: 88px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
+    min-height:88px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:25px;
 }
 
 .brand {
-    display: flex;
-    align-items: center;
-    gap: 13px;
+    display:flex;
+    align-items:center;
+    gap:13px;
 }
 
 .brand-logo {
-    width: 49px;
-    height: 49px;
-    flex-shrink: 0;
+    width:49px;
+    height:49px;
+    flex-shrink:0;
 }
 
 .brand-title {
-    font-size: 21px;
-    line-height: 1.1;
-    color: var(--navy);
-    letter-spacing: 2px;
-    font-weight: 900;
+    font-size:21px;
+    line-height:1.1;
+    color:var(--navy);
+    letter-spacing:2px;
+    font-weight:900;
 }
 
 .brand-subtitle {
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    color: var(--blue);
-    margin-top: 5px;
+    font-size:9px;
+    font-weight:700;
+    letter-spacing:3px;
+    color:var(--blue);
+    margin-top:5px;
 }
 
 nav {
-    display: flex;
-    align-items: center;
-    gap: 25px;
+    display:flex;
+    align-items:center;
+    gap:25px;
 }
 
 nav a {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--text);
-    transition: color .2s;
+    font-size:13px;
+    font-weight:600;
+    color:var(--text);
+    transition:color .2s;
 }
 
 nav a:hover {
-    color: var(--blue);
+    color:var(--blue);
 }
 
 .nav-contact {
-    padding: 11px 20px;
-    background: var(--navy);
-    color: white;
-    border-radius: 8px;
+    padding:11px 20px;
+    background:var(--navy);
+    color:white;
+    border-radius:8px;
 }
 
 nav .nav-contact:hover {
-    background: var(--blue);
-    color: white;
+    background:var(--blue);
+    color:white;
 }
 
 .menu-toggle {
-    display: none;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: white;
-    color: var(--navy);
-    padding: 7px 13px;
-    font-size: 23px;
-    cursor: pointer;
-}
-
-.preparation-notice {
-    padding: 11px 20px;
-    background: #EDF5FA;
-    color: #536D84;
-    text-align: center;
-    font-size: 12px;
-    border-bottom: 1px solid var(--border);
+    display:none;
+    border:1px solid var(--border);
+    border-radius:8px;
+    background:white;
+    color:var(--navy);
+    padding:7px 13px;
+    font-size:23px;
+    cursor:pointer;
 }
 
 /* HERO */
 
 .hero {
-    position: relative;
-    min-height: 680px;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-    padding: 95px 0;
+    position:relative;
+    min-height:680px;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    padding:95px 0;
     background:
-        radial-gradient(circle at 85% 30%, #CFEAF4, transparent 40%),
-        linear-gradient(125deg, #FFFFFF 0%, #F3F8FC 65%, #E2ECF5 100%);
+        radial-gradient(circle at 85% 30%,#CFEAF4,transparent 40%),
+        linear-gradient(125deg,#FFFFFF 0%,#F3F8FC 65%,#E2ECF5 100%);
 }
 
 .hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
+    content:"";
+    position:absolute;
+    inset:0;
     background-image:
-        linear-gradient(rgba(16,36,62,.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(16,36,62,.035) 1px, transparent 1px);
-    background-size: 45px 45px;
-    pointer-events: none;
-    mask-image: linear-gradient(90deg, transparent, black);
+        linear-gradient(rgba(16,36,62,.035) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(16,36,62,.035) 1px,transparent 1px);
+    background-size:45px 45px;
+    pointer-events:none;
+    mask-image:linear-gradient(90deg,transparent,black);
 }
 
 .hero-grid {
-    position: relative;
-    display: grid;
-    grid-template-columns: 1fr 1.05fr;
-    gap: 65px;
-    align-items: center;
+    position:relative;
+    display:grid;
+    grid-template-columns:1fr 1.05fr;
+    gap:65px;
+    align-items:center;
 }
 
 .eyebrow {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    color: var(--blue);
-    margin-bottom: 22px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    color:var(--blue);
+    margin-bottom:22px;
 }
 
 .eyebrow::before {
-    content: "";
-    width: 25px;
-    height: 3px;
-    flex-shrink: 0;
-    border-radius: 8px;
-    background: var(--teal);
+    content:"";
+    width:25px;
+    height:3px;
+    flex-shrink:0;
+    border-radius:8px;
+    background:var(--teal);
 }
 
 h1 {
-    color: var(--navy);
-    font-size: clamp(43px,5.3vw,76px);
-    font-weight: 800;
-    letter-spacing: -3px;
-    line-height: 1.08;
-    margin-bottom: 26px;
+    color:var(--navy);
+    font-size:clamp(43px,5.3vw,76px);
+    font-weight:800;
+    letter-spacing:-3px;
+    line-height:1.08;
+    margin-bottom:26px;
 }
 
 .gradient-text {
-    background: linear-gradient(110deg,var(--blue),#008E91);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    background:linear-gradient(110deg,var(--blue),#008E91);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
 }
 
 .hero-description {
-    max-width: 590px;
-    font-size: 17px;
-    color: var(--muted);
+    max-width:590px;
+    font-size:17px;
+    color:var(--muted);
 }
 
 .actions {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 13px;
-    margin-top: 32px;
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:13px;
+    margin-top:32px;
 }
 
 .button {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    padding: 14px 24px;
-    border-radius: 8px;
-    background: var(--blue);
-    color: white;
-    font-weight: 700;
-    font-size: 13px;
-    transition: transform .25s, background .25s;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    padding:14px 24px;
+    border-radius:8px;
+    background:var(--blue);
+    color:white;
+    font-weight:700;
+    font-size:13px;
+    transition:transform .25s,background .25s;
 }
 
 .button:hover {
-    background: var(--blue-dark);
-    transform: translateY(-3px);
+    background:var(--blue-dark);
+    transform:translateY(-3px);
 }
 
 .button-outline {
-    background: transparent;
-    border: 1px solid #A9C7DD;
-    color: var(--navy);
+    background:transparent;
+    border:1px solid #A9C7DD;
+    color:var(--navy);
 }
 
 .button-outline:hover {
-    background: var(--navy);
-    color: white;
+    background:var(--navy);
+    color:white;
 }
 
 .hero-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 28px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:28px;
 }
 
 .hero-tags span {
-    border: 1px solid #D1E0EC;
-    background: rgba(255,255,255,.65);
-    border-radius: 25px;
-    padding: 6px 13px;
-    color: var(--muted);
-    font-size: 11px;
+    border:1px solid #D1E0EC;
+    background:rgba(255,255,255,.65);
+    border-radius:25px;
+    padding:6px 13px;
+    color:var(--muted);
+    font-size:11px;
 }
 
-/* TECHNOLOGY DASHBOARD ILLUSTRATION */
+/* ANIMATED TECHNOLOGY DASHBOARD */
 
 .visual-area {
-    position: relative;
-    min-width: 0;
-    padding: 30px 15px 40px;
+    position:relative;
+    min-width:0;
+    padding:30px 15px 40px;
 }
 
 .dashboard {
-    position: relative;
-    background: var(--navy);
-    border: 1px solid #304B69;
-    border-radius: 20px;
-    padding: 19px;
-    box-shadow: 0 35px 80px rgba(16,36,62,.24);
-    transform: rotate(-2deg);
+    position:relative;
+    background:var(--navy);
+    border:1px solid #304B69;
+    border-radius:20px;
+    padding:19px;
+    box-shadow:0 35px 80px rgba(16,36,62,.24);
+    transform:rotate(-2deg);
 }
 
 .dashboard-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    color: #CADCEB;
-    font-size: 11px;
-    padding: 0 3px 15px;
-    gap: 8px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    color:#CADCEB;
+    font-size:11px;
+    padding:0 3px 15px;
+    gap:8px;
 }
 
 .window-dots {
-    display: flex;
-    gap: 5px;
+    display:flex;
+    gap:5px;
 }
 
 .window-dots i {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #5E7893;
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:#5E7893;
 }
 
 .window-dots i:first-child {
-    background: #00B8A9;
+    background:var(--teal);
 }
 
 .dashboard-body {
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 12px;
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:12px;
 }
 
 .phone {
-    min-width: 0;
-    background: #07192B;
-    border-radius: 20px;
-    padding: 8px;
-    border: 1px solid #4B6782;
+    min-width:0;
+    background:#07192B;
+    border-radius:20px;
+    padding:8px;
+    border:1px solid #4B6782;
 }
 
 .phone-screen {
-    border-radius: 13px;
-    background: #F3F8FC;
-    padding: 12px;
-    min-height: 260px;
+    border-radius:13px;
+    background:var(--background);
+    padding:12px;
+    min-height:260px;
 }
 
 .phone-notch {
-    width: 40%;
-    height: 4px;
-    border-radius: 20px;
-    background: #A9C2D8;
-    margin: 0 auto 16px;
+    width:40%;
+    height:4px;
+    border-radius:20px;
+    background:#A9C2D8;
+    margin:0 auto 16px;
 }
 
 .phone-heading {
-    font-weight: 800;
-    color: var(--navy);
-    font-size: 13px;
-    margin-bottom: 4px;
+    font-weight:800;
+    color:var(--navy);
+    font-size:13px;
+    margin-bottom:4px;
 }
 
 .phone-caption {
-    font-size: 9px;
-    color: var(--muted);
+    font-size:9px;
+    color:var(--muted);
 }
 
 .app-preview {
-    background: linear-gradient(135deg,#0077B6,#00A6A0);
-    padding: 15px 10px;
-    border-radius: 9px;
-    margin-top: 14px;
-    color: white;
-    font-size: 11px;
+    background:linear-gradient(135deg,#0077B6,#00A6A0);
+    padding:15px 10px;
+    border-radius:9px;
+    margin-top:14px;
+    color:white;
+    font-size:11px;
 }
 
 .app-preview strong {
-    font-size: 24px;
-    display: block;
+    font-size:24px;
+    display:block;
 }
 
 .app-mini-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 7px;
-    margin-top: 12px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:7px;
+    margin-top:12px;
 }
 
 .app-mini-card {
-    min-height: 49px;
-    background: white;
-    border-radius: 7px;
-    border: 1px solid #DFE9F1;
-    padding: 7px;
+    min-height:49px;
+    background:white;
+    border-radius:7px;
+    border:1px solid #DFE9F1;
+    padding:7px;
 }
 
 .mini-symbol {
-    width: 16px;
-    height: 16px;
-    border-radius: 5px;
-    background: #D6EBF5;
-    margin-bottom: 7px;
+    width:16px;
+    height:16px;
+    border-radius:5px;
+    background:#D6EBF5;
+    margin-bottom:7px;
 }
 
 .mini-line {
-    height: 4px;
-    border-radius: 5px;
-    background: #CBDCE9;
-    width: 80%;
-    margin-top: 4px;
+    height:4px;
+    border-radius:5px;
+    background:#CBDCE9;
+    width:80%;
+    margin-top:4px;
 }
 
 .dashboard-panels {
-    display: grid;
-    gap: 12px;
+    min-width:0;
+    display:grid;
+    gap:12px;
 }
 
 .graph-panel {
-    background: #19334E;
-    border: 1px solid #304E6A;
-    border-radius: 10px;
-    padding: 14px;
-    overflow: hidden;
+    background:#19334E;
+    border:1px solid #304E6A;
+    border-radius:10px;
+    padding:14px;
+    overflow:hidden;
 }
 
 .graph-heading {
-    font-size: 11px;
-    color: #AFC7DD;
-    margin-bottom: 10px;
+    font-size:11px;
+    color:#AFC7DD;
+    margin-bottom:10px;
 }
 
 .graph-panel strong {
-    color: white;
-    font-size: 16px;
+    color:white;
+    font-size:16px;
 }
 
 .graph-panel svg {
-    width: 100%;
-    display: block;
-    margin-top: 5px;
+    width:100%;
+    display:block;
+    margin-top:5px;
 }
 
 .graph-line {
-    stroke-dasharray: 500;
-    stroke-dashoffset: 500;
-    animation: draw 3s ease forwards;
+    stroke-dasharray:500;
+    stroke-dashoffset:500;
+    animation:draw 3s ease forwards;
 }
 
 @keyframes draw {
-    to { stroke-dashoffset: 0; }
+    to {stroke-dashoffset:0;}
 }
 
 .infrastructure-panel {
-    background: #19334E;
-    border: 1px solid #304E6A;
-    padding: 13px;
-    border-radius: 10px;
+    background:#19334E;
+    border:1px solid #304E6A;
+    padding:13px;
+    border-radius:10px;
 }
 
 .node-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 7px;
-    margin-top: 12px;
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:7px;
+    margin-top:12px;
 }
 
 .node {
-    border: 1px solid #44647F;
-    background: #10243E;
-    padding: 10px 3px;
-    text-align: center;
-    border-radius: 7px;
-    color: #BDD6E9;
-    font-size: 9px;
+    border:1px solid #44647F;
+    background:#10243E;
+    padding:10px 3px;
+    text-align:center;
+    border-radius:7px;
+    color:#BDD6E9;
+    font-size:9px;
 }
 
 .node-icon {
-    display: block;
-    width: 22px;
-    height: 15px;
-    border: 1px solid #47D4C9;
-    border-radius: 3px;
-    margin: 0 auto 7px;
-    position: relative;
+    display:block;
+    width:22px;
+    height:15px;
+    border:1px solid #47D4C9;
+    border-radius:3px;
+    margin:0 auto 7px;
+    position:relative;
 }
 
 .node-icon::after {
-    content: "";
-    position: absolute;
-    width: 9px;
-    height: 1px;
-    background: #47D4C9;
-    bottom: 3px;
-    left: 5px;
+    content:"";
+    position:absolute;
+    width:9px;
+    height:1px;
+    background:#47D4C9;
+    bottom:3px;
+    left:5px;
 }
 
 .floating-card {
-    position: absolute;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    gap: 11px;
-    padding: 13px 18px;
-    border: 1px solid #D8E5EE;
-    background: white;
-    border-radius: 12px;
-    box-shadow: var(--shadow);
-    animation: float 6s ease-in-out infinite;
+    position:absolute;
+    z-index:2;
+    display:flex;
+    align-items:center;
+    gap:11px;
+    padding:13px 18px;
+    border:1px solid #D8E5EE;
+    background:white;
+    border-radius:12px;
+    box-shadow:var(--shadow);
+    animation:float 6s ease-in-out infinite;
 }
 
 .floating-card strong {
-    display: block;
-    color: var(--navy);
-    font-size: 12px;
+    display:block;
+    color:var(--navy);
+    font-size:12px;
 }
 
 .floating-card span {
-    color: var(--muted);
-    font-size: 10px;
+    color:var(--muted);
+    font-size:10px;
 }
 
 .floating-icon {
-    width: 34px;
-    height: 34px;
-    display: grid;
-    place-items: center;
-    background: #E2F5F5;
-    color: #008F87;
-    font-size: 18px;
-    font-weight: 800;
-    border-radius: 9px;
+    width:34px;
+    height:34px;
+    display:grid;
+    place-items:center;
+    background:#E2F5F5;
+    color:#008F87;
+    font-size:18px;
+    font-weight:800;
+    border-radius:9px;
 }
 
 .float-top {
-    right: -8px;
-    top: 0;
+    right:-8px;
+    top:0;
 }
 
 .float-bottom {
-    left: -6px;
-    bottom: 0;
-    animation-delay: -3s;
-}
-
-.visual-caption {
-    font-size: 10px;
-    color: var(--muted);
-    text-align: center;
-    margin-top: 30px;
+    left:-6px;
+    bottom:0;
+    animation-delay:-3s;
 }
 
 @keyframes float {
-    0%,100% { transform: translateY(0); }
-    50% { transform: translateY(-9px); }
+    0%,100% {transform:translateY(0);}
+    50% {transform:translateY(-9px);}
 }
 
 /* CAPABILITY STRIP */
 
 .capability-strip {
-    background: var(--navy);
-    color: white;
+    background:var(--navy);
+    color:white;
 }
 
 .capability-grid {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
 }
 
 .capability-item {
-    padding: 26px 15px;
-    border-right: 1px solid rgba(255,255,255,.1);
-    text-align: center;
+    padding:26px 15px;
+    border-right:1px solid rgba(255,255,255,.1);
+    text-align:center;
 }
 
 .capability-item:last-child {
-    border-right: none;
+    border-right:none;
 }
 
 .capability-item strong {
-    display: block;
-    font-size: 14px;
-    margin-bottom: 4px;
+    display:block;
+    font-size:14px;
+    margin-bottom:4px;
 }
 
 .capability-item span {
-    font-size: 11px;
-    color: #AFC7DD;
+    font-size:11px;
+    color:#AFC7DD;
 }
 
 /* GENERAL SECTIONS */
 
 .section-padding {
-    padding: 95px 0;
+    padding:95px 0;
 }
 
 .section-title {
-    font-size: clamp(32px,4vw,50px);
-    color: var(--navy);
-    font-weight: 800;
-    letter-spacing: -1.5px;
-    line-height: 1.15;
-    margin-bottom: 22px;
+    font-size:clamp(32px,4vw,50px);
+    color:var(--navy);
+    font-weight:800;
+    letter-spacing:-1.5px;
+    line-height:1.15;
+    margin-bottom:22px;
 }
 
 .section-description {
-    color: var(--muted);
-    font-size: 15px;
-    max-width: 710px;
+    color:var(--muted);
+    font-size:15px;
+    max-width:710px;
 }
 
-.section-description + .section-description {
-    margin-top: 17px;
+.section-description+.section-description {
+    margin-top:17px;
 }
 
 .center-heading {
-    text-align: center;
-    max-width: 780px;
-    margin: 0 auto 45px;
+    text-align:center;
+    max-width:780px;
+    margin:0 auto 45px;
 }
 
 .center-heading .eyebrow {
-    justify-content: center;
+    justify-content:center;
 }
 
 .center-heading .section-description {
-    margin: auto;
+    margin:auto;
 }
 
 /* ABOUT */
 
 .about-grid {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    align-items: center;
-    gap: 65px;
+    display:grid;
+    grid-template-columns:1.1fr 1fr;
+    align-items:center;
+    gap:65px;
 }
 
 .about-visual {
-    position: relative;
+    position:relative;
     background:
         radial-gradient(circle at 85% 0%,#D3EAF2,transparent 60%),
         var(--background);
-    border: 1px solid var(--border);
-    border-radius: 22px;
-    padding: 35px;
+    border:1px solid var(--border);
+    border-radius:22px;
+    padding:35px;
 }
 
 .about-visual svg {
-    width: 100%;
-    max-height: 230px;
+    width:100%;
+    max-height:230px;
 }
 
 .profile-card {
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 13px;
-    padding: 23px;
-    margin-top: 20px;
-    box-shadow: var(--shadow);
+    background:white;
+    border:1px solid var(--border);
+    border-radius:13px;
+    padding:23px;
+    margin-top:20px;
+    box-shadow:var(--shadow);
 }
 
 .profile-card h3 {
-    color: var(--navy);
-    font-size: 17px;
-    margin-bottom: 17px;
+    color:var(--navy);
+    font-size:17px;
+    margin-bottom:17px;
 }
 
 .profile-row {
-    padding: 13px 0;
-    border-top: 1px solid var(--border);
-    overflow-wrap: anywhere;
+    padding:13px 0;
+    border-top:1px solid var(--border);
+    overflow-wrap:anywhere;
 }
 
 .profile-row span {
-    display: block;
-    color: var(--muted);
-    font-size: 11px;
+    display:block;
+    color:var(--muted);
+    font-size:11px;
 }
 
 .profile-row strong {
-    color: var(--navy);
-    font-size: 14px;
+    color:var(--navy);
+    font-size:14px;
 }
 
 .profile-row a {
-    color: var(--blue);
+    color:var(--blue);
+}
+
+.profile-row a:hover {
+    text-decoration:underline;
 }
 
 /* BUSINESS DIVISIONS */
 
 .divisions {
-    background: var(--background);
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
+    background:var(--background);
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
 }
 
 .divisions-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 26px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:26px;
 }
 
 .division {
-    position: relative;
-    overflow: hidden;
-    min-height: 290px;
-    border-radius: 18px;
-    padding: 37px;
-    color: white;
+    position:relative;
+    overflow:hidden;
+    min-height:290px;
+    border-radius:18px;
+    padding:37px;
+    color:white;
 }
 
 .division-blue {
-    background: linear-gradient(135deg,#005C92,#0077B6);
+    background:linear-gradient(135deg,#005C92,#0077B6);
 }
 
 .division-navy {
-    background: linear-gradient(135deg,#10243E,#1F4561);
+    background:linear-gradient(135deg,#10243E,#1F4561);
 }
 
 .division::after {
-    content: "";
-    position: absolute;
-    top: -80px;
-    right: -80px;
-    width: 240px;
-    height: 240px;
-    border: 1px solid rgba(255,255,255,.16);
-    border-radius: 50%;
+    content:"";
+    position:absolute;
+    top:-80px;
+    right:-80px;
+    width:240px;
+    height:240px;
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:50%;
     box-shadow:
         0 0 0 25px rgba(255,255,255,.04),
         0 0 0 50px rgba(255,255,255,.025);
-    pointer-events: none;
+    pointer-events:none;
 }
 
 .division-label {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    color: #B8EEF1;
-    margin-bottom: 20px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:2px;
+    color:#B8EEF1;
+    margin-bottom:20px;
 }
 
 .division h3 {
-    position: relative;
-    z-index: 1;
-    font-size: 29px;
-    line-height: 1.25;
-    margin-bottom: 15px;
+    position:relative;
+    z-index:1;
+    font-size:29px;
+    line-height:1.25;
+    margin-bottom:15px;
 }
 
 .division p {
-    font-size: 15px;
-    color: #D2E7F5;
-    max-width: 450px;
-    margin-bottom: 22px;
+    font-size:15px;
+    color:#D2E7F5;
+    max-width:450px;
+    margin-bottom:22px;
 }
 
 .division a {
-    font-size: 13px;
-    font-weight: 800;
-    display: inline-block;
-    padding-bottom: 4px;
-    border-bottom: 1px solid rgba(255,255,255,.5);
+    font-size:13px;
+    font-weight:800;
+    display:inline-block;
+    padding-bottom:4px;
+    border-bottom:1px solid rgba(255,255,255,.5);
 }
 
 /* DETAILED SERVICES */
 
 .services-grid {
-    display: grid;
-    grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: 23px;
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:23px;
 }
 
 .service-card {
-    padding: 29px;
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    box-shadow: 0 5px 25px rgba(16,36,62,.035);
-    transition: transform .25s, box-shadow .25s, border-color .25s;
+    display:flex;
+    flex-direction:column;
+    padding:29px;
+    background:white;
+    border:1px solid var(--border);
+    border-radius:15px;
+    box-shadow:0 5px 25px rgba(16,36,62,.035);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
 }
 
 .service-card:hover {
-    transform: translateY(-6px);
-    border-color: #80BECF;
-    box-shadow: var(--shadow);
+    transform:translateY(-6px);
+    border-color:#80BECF;
+    box-shadow:var(--shadow);
 }
 
 .service-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
 }
 
 .service-icon {
-    width: 55px;
-    height: 55px;
-    display: grid;
-    place-items: center;
-    border-radius: 13px;
-    background: #E4F3FA;
-    color: var(--blue);
+    width:55px;
+    height:55px;
+    display:grid;
+    place-items:center;
+    border-radius:13px;
+    background:#E4F3FA;
+    color:var(--blue);
 }
 
 .service-icon svg {
-    width: 29px;
-    height: 29px;
-    stroke: currentColor;
-    fill: none;
-    stroke-width: 1.7;
-    stroke-linecap: round;
-    stroke-linejoin: round;
+    width:29px;
+    height:29px;
+    stroke:currentColor;
+    fill:none;
+    stroke-width:1.7;
+    stroke-linecap:round;
+    stroke-linejoin:round;
 }
 
 .service-number {
-    font-size: 13px;
-    font-weight: 700;
-    color: #A7B8C9;
+    font-size:13px;
+    font-weight:700;
+    color:#A7B8C9;
 }
 
 .service-card h3 {
-    color: var(--navy);
-    font-size: 20px;
-    line-height: 1.35;
-    margin-bottom: 12px;
+    color:var(--navy);
+    font-size:20px;
+    line-height:1.35;
+    margin-bottom:12px;
 }
 
 .service-card p {
-    font-size: 14px;
-    color: var(--muted);
-    margin-bottom: 18px;
+    font-size:14px;
+    color:var(--muted);
+    margin-bottom:18px;
 }
 
 .service-card ul {
-    list-style: none;
-    padding-top: 14px;
-    border-top: 1px solid var(--border);
+    list-style:none;
+    padding-top:14px;
+    border-top:1px solid var(--border);
+    margin-bottom:20px;
 }
 
 .service-card li {
-    font-size: 13px;
-    color: var(--text);
-    position: relative;
-    padding: 6px 0 6px 19px;
+    font-size:13px;
+    color:var(--text);
+    position:relative;
+    padding:6px 0 6px 19px;
 }
 
 .service-card li::before {
-    content: "";
-    position: absolute;
-    top: 15px;
-    left: 0;
-    width: 7px;
-    height: 7px;
-    background: var(--teal);
-    border-radius: 50%;
+    content:"";
+    position:absolute;
+    top:15px;
+    left:0;
+    width:7px;
+    height:7px;
+    background:var(--teal);
+    border-radius:50%;
 }
 
-/* APPLICATION DEVELOPMENT PROCESS */
+.service-link {
+    display:block;
+    color:var(--blue-dark);
+    font-weight:700;
+    font-size:13px;
+    padding-top:17px;
+    border-top:1px solid var(--border);
+    margin-top:auto;
+}
+
+.service-link:hover {
+    text-decoration:underline;
+}
+
+/* APPLICATION DEVELOPMENT LIFECYCLE */
 
 .process {
-    background: var(--navy);
-    color: white;
-    position: relative;
-    overflow: hidden;
+    background:var(--navy);
+    color:white;
+    position:relative;
+    overflow:hidden;
 }
 
 .process .section-title {
-    color: white;
+    color:white;
 }
 
 .process .eyebrow {
-    color: #77E2D8;
+    color:#77E2D8;
 }
 
 .process .section-description {
-    color: #B4C8DA;
+    color:#B4C8DA;
 }
 
 .process-grid {
-    display: grid;
-    grid-template-columns: repeat(5,1fr);
-    gap: 15px;
-    margin-top: 45px;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:15px;
+    margin-top:45px;
 }
 
 .process-step {
-    border-top: 2px solid #00B8A9;
-    background: #19334E;
-    padding: 26px 19px;
-    border-radius: 0 0 12px 12px;
+    border-top:2px solid var(--teal);
+    background:#19334E;
+    padding:26px 19px;
+    border-radius:0 0 12px 12px;
 }
 
 .process-number {
-    font-size: 35px;
-    color: #6BDCD1;
-    font-weight: 300;
-    margin-bottom: 15px;
+    font-size:35px;
+    color:#6BDCD1;
+    font-weight:300;
+    margin-bottom:15px;
 }
 
 .process-step h3 {
-    font-size: 17px;
-    margin-bottom: 12px;
+    font-size:17px;
+    margin-bottom:12px;
 }
 
 .process-step p {
-    font-size: 13px;
-    color: #B4C8DA;
+    font-size:13px;
+    color:#B4C8DA;
 }
 
-/* TECHNOLOGY SOLUTIONS */
+/* ICT SOLUTIONS */
 
 .solutions {
-    background: var(--background);
+    background:var(--background);
 }
 
 .solutions-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 55px;
-    align-items: start;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:55px;
+    align-items:start;
 }
 
 .solution-list {
-    display: grid;
-    gap: 13px;
+    display:grid;
+    gap:13px;
 }
 
 .solution-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 15px;
-    padding: 22px;
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 12px;
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+    padding:22px;
+    background:white;
+    border:1px solid var(--border);
+    border-radius:12px;
 }
 
 .solution-icon {
-    width: 40px;
-    height: 40px;
-    flex-shrink: 0;
-    border-radius: 10px;
-    display: grid;
-    place-items: center;
-    background: #E0F4F2;
-    color: #008F87;
-    font-size: 17px;
-    font-weight: 800;
+    width:40px;
+    height:40px;
+    flex-shrink:0;
+    border-radius:10px;
+    display:grid;
+    place-items:center;
+    background:#E0F4F2;
+    color:#008F87;
+    font-size:17px;
+    font-weight:800;
 }
 
 .solution-item h3 {
-    font-size: 16px;
-    color: var(--navy);
-    margin-bottom: 6px;
+    font-size:16px;
+    color:var(--navy);
+    margin-bottom:6px;
 }
 
 .solution-item p {
-    color: var(--muted);
-    font-size: 13px;
+    color:var(--muted);
+    font-size:13px;
 }
 
-/* PRINCIPLES */
+/* GUIDING PRINCIPLES */
 
 .principles-grid {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 20px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
 }
 
 .principle {
-    padding: 25px;
-    background: var(--background);
-    border-radius: 13px;
-    border: 1px solid var(--border);
+    padding:25px;
+    background:var(--background);
+    border-radius:13px;
+    border:1px solid var(--border);
 }
 
 .principle-mark {
-    color: var(--blue);
-    font-size: 29px;
-    font-weight: 700;
-    margin-bottom: 15px;
+    color:var(--blue);
+    font-size:29px;
+    font-weight:700;
+    margin-bottom:15px;
 }
 
 .principle h3 {
-    color: var(--navy);
-    font-size: 17px;
-    margin-bottom: 10px;
+    color:var(--navy);
+    font-size:17px;
+    margin-bottom:10px;
 }
 
 .principle p {
-    color: var(--muted);
-    font-size: 13px;
+    color:var(--muted);
+    font-size:13px;
 }
 
 /* CONTACT */
 
 .contact {
-    padding: 85px 0;
-    background: linear-gradient(125deg,#E2ECF5,#F3F8FC);
-    border-top: 1px solid var(--border);
+    padding:85px 0;
+    background:linear-gradient(125deg,#E2ECF5,#F3F8FC);
+    border-top:1px solid var(--border);
 }
 
 .contact-grid {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    gap: 55px;
-    align-items: center;
+    display:grid;
+    grid-template-columns:1.1fr 1fr;
+    gap:55px;
+    align-items:center;
 }
 
 .contact-card {
-    border: 1px solid var(--border);
-    border-radius: 17px;
-    padding: 32px;
-    background: white;
-    box-shadow: var(--shadow);
+    border:1px solid var(--border);
+    border-radius:17px;
+    padding:32px;
+    background:white;
+    box-shadow:var(--shadow);
 }
 
 .contact-card h3 {
-    color: var(--navy);
-    font-size: 23px;
-    margin-bottom: 20px;
+    color:var(--navy);
+    font-size:23px;
+    margin-bottom:20px;
 }
 
 .contact-label {
-    font-size: 11px;
-    color: var(--muted);
-    margin-top: 17px;
-    margin-bottom: 5px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
+    font-size:11px;
+    color:var(--muted);
+    margin-top:17px;
+    margin-bottom:5px;
+    letter-spacing:1px;
+    text-transform:uppercase;
 }
 
 .contact-value {
-    color: var(--navy);
-    font-size: 15px;
-    font-weight: 600;
-    overflow-wrap: anywhere;
+    color:var(--navy);
+    font-size:15px;
+    font-weight:600;
+    overflow-wrap:anywhere;
 }
 
 .contact-value a {
-    color: var(--blue);
+    color:var(--blue);
+}
+
+.contact-value a:hover {
+    text-decoration:underline;
+}
+
+.contact-actions {
+    display:grid;
+    gap:11px;
+    margin-top:24px;
 }
 
 .contact-note {
-    border-top: 1px solid var(--border);
-    padding-top: 17px;
-    margin-top: 24px;
-    color: var(--muted);
-    font-size: 12px;
+    border-top:1px solid var(--border);
+    padding-top:17px;
+    margin-top:24px;
+    color:var(--muted);
+    font-size:12px;
 }
 
 /* FOOTER */
 
 footer {
-    background: var(--navy-deep);
-    color: #B6CADD;
-    padding: 55px 0 25px;
+    background:var(--navy-deep);
+    color:#B6CADD;
+    padding:55px 0 25px;
 }
 
 .footer-grid {
-    display: grid;
-    grid-template-columns: 1.6fr 1fr 1.1fr;
-    gap: 45px;
-    padding-bottom: 40px;
+    display:grid;
+    grid-template-columns:1.6fr 1fr 1.1fr;
+    gap:45px;
+    padding-bottom:40px;
 }
 
 footer .brand-title {
-    color: white;
+    color:white;
 }
 
 footer .brand-subtitle {
-    color: #77C9E0;
+    color:#77C9E0;
 }
 
 footer h4 {
-    color: white;
-    font-size: 15px;
-    margin-bottom: 18px;
+    color:white;
+    font-size:15px;
+    margin-bottom:18px;
 }
 
 footer p {
-    font-size: 13px;
+    font-size:13px;
 }
 
 .footer-links {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    font-size: 13px;
-    overflow-wrap: anywhere;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    font-size:13px;
+    overflow-wrap:anywhere;
 }
 
 .footer-links a:hover {
-    color: #65E2D2;
+    color:#65E2D2;
 }
 
 .copyright {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
-    border-top: 1px solid rgba(255,255,255,.12);
-    padding-top: 23px;
-    font-size: 11px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:15px;
+    border-top:1px solid rgba(255,255,255,.12);
+    padding-top:23px;
+    font-size:11px;
 }
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid var(--teal);
-    outline-offset: 5px;
+    outline:3px solid #008E91;
+    outline-offset:5px;
 }
 
 /* RESPONSIVE DESIGN */
 
-@media (max-width: 1050px) {
+@media(max-width:1050px) {
 
     .hero-grid,
     .about-grid,
     .solutions-grid,
     .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
+        grid-template-columns:1fr;
+        gap:35px;
     }
 
     .hero {
-        min-height: auto;
-        padding: 70px 0;
+        min-height:auto;
+        padding:70px 0;
     }
 
     .visual-area {
-        max-width: 560px;
-        width: 100%;
-        margin: auto;
+        max-width:560px;
+        width:100%;
+        margin:auto;
     }
 
     .services-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns:repeat(2,minmax(0,1fr));
     }
 
     .process-grid {
-        grid-template-columns: repeat(3,1fr);
+        grid-template-columns:repeat(3,1fr);
     }
 
     .principles-grid {
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns:repeat(2,1fr);
     }
 
     .menu-toggle {
-        display: block;
+        display:block;
     }
 
     nav {
-        display: none;
-        position: absolute;
-        top: 88px;
-        left: 0;
-        right: 0;
-        padding: 25px;
-        background: white;
-        flex-direction: column;
-        align-items: flex-start;
-        border-bottom: 1px solid var(--border);
-        box-shadow: var(--shadow);
+        display:none;
+        position:absolute;
+        top:88px;
+        left:0;
+        right:0;
+        padding:25px;
+        background:white;
+        flex-direction:column;
+        align-items:flex-start;
+        border-bottom:1px solid var(--border);
+        box-shadow:var(--shadow);
     }
 
     nav.open {
-        display: flex;
+        display:flex;
     }
 
     .section-padding {
-        padding: 70px 0;
+        padding:70px 0;
     }
 }
 
-@media (max-width: 650px) {
+@media(max-width:650px) {
 
     .topbar-inner {
-        justify-content: center;
-        text-align: center;
+        justify-content:center;
+        text-align:center;
     }
 
     .topbar-secondary {
-        display: none;
+        display:none;
     }
 
     .brand-title {
-        font-size: 17px;
+        font-size:17px;
     }
 
     .brand-subtitle {
-        font-size: 8px;
-        letter-spacing: 2px;
+        font-size:8px;
+        letter-spacing:2px;
     }
 
     .brand-logo {
-        width: 43px;
-        height: 43px;
+        width:43px;
+        height:43px;
     }
 
     h1 {
-        font-size: clamp(37px,10vw,53px);
-        letter-spacing: -1.8px;
+        font-size:clamp(37px,10vw,53px);
+        letter-spacing:-1.8px;
     }
 
     .hero-description {
-        font-size: 15px;
+        font-size:15px;
     }
 
     .services-grid,
@@ -1244,102 +1260,120 @@ button:focus-visible {
     .process-grid,
     .principles-grid,
     .footer-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns:1fr;
     }
 
     .capability-grid {
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns:repeat(2,1fr);
     }
 
     .capability-item {
-        border-bottom: 1px solid rgba(255,255,255,.1);
-        padding: 20px 8px;
+        border-bottom:1px solid rgba(255,255,255,.1);
+        padding:20px 8px;
     }
 
     .capability-item strong {
-        font-size: 12px;
+        font-size:12px;
     }
 
     .dashboard {
-        padding: 11px;
-        transform: none;
+        padding:11px;
+        transform:none;
     }
 
-    .dashboard-body {
-        gap: 7px;
-    }
-
+    .dashboard-body,
     .dashboard-panels {
-        gap: 7px;
+        gap:7px;
     }
 
     .phone-screen {
-        min-height: 230px;
-        padding: 9px;
+        min-height:230px;
+        padding:9px;
     }
 
     .graph-panel,
     .infrastructure-panel {
-        padding: 10px;
+        padding:10px;
     }
 
     .node-row {
-        gap: 4px;
+        gap:4px;
     }
 
     .node {
-        font-size: 8px;
+        font-size:8px;
     }
 
     .floating-card {
-        padding: 9px 12px;
+        padding:9px 12px;
     }
 
     .floating-card strong {
-        font-size: 10px;
+        font-size:10px;
     }
 
     .floating-card span {
-        font-size: 9px;
+        font-size:9px;
     }
 
     .float-top {
-        right: 0;
+        right:0;
     }
 
     .float-bottom {
-        left: 0;
+        left:0;
     }
 
     .division,
     .contact-card,
     .about-visual,
     .service-card {
-        padding: 24px;
+        padding:24px;
     }
 
     .division h3 {
-        font-size: 25px;
+        font-size:25px;
     }
 
     .section-padding {
-        padding: 58px 0;
+        padding:58px 0;
+    }
+
+    .contact-actions .button {
+        text-align:center;
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media(max-width:360px) {
+
+    .dashboard-body {
+        grid-template-columns:1fr;
+    }
+
+    .phone {
+        max-width:170px;
+        margin:auto;
+        width:100%;
+    }
+
+    .brand-title {
+        font-size:15px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
 
     html {
-        scroll-behavior: auto;
+        scroll-behavior:auto;
     }
 
     *,*::before,*::after {
-        animation: none !important;
-        transition: none !important;
+        animation:none!important;
+        transition:none!important;
     }
 
     .graph-line {
-        stroke-dashoffset: 0;
+        stroke-dashoffset:0;
     }
 }
 </style>
@@ -1350,21 +1384,27 @@ button:focus-visible {
 <!-- TOP INFORMATION BAR -->
 
 <div class="topbar">
+
     <div class="container topbar-inner">
+
         <span>
             <i class="status-dot"></i>
             APPLICATION DEVELOPMENT &amp; ICT SOLUTIONS
         </span>
 
-        <span class="topbar-secondary">
-            SOFTWARE &bull; CONNECTIVITY &bull; DIGITAL TECHNOLOGY
-        </span>
+        <a class="topbar-secondary"
+           href="mailto:contact@flymodeflightcentre.site">
+            contact@flymodeflightcentre.site
+        </a>
+
     </div>
+
 </div>
 
 <!-- NAVIGATION -->
 
 <header>
+
     <div class="container navbar">
 
         <a class="brand" href="#home"
@@ -1393,12 +1433,14 @@ button:focus-visible {
         </a>
 
         <button class="menu-toggle"
+                type="button"
                 aria-label="Toggle navigation"
                 aria-controls="navigation"
                 aria-expanded="false"
                 onclick="toggleMenu()">&#9776;</button>
 
         <nav id="navigation" aria-label="Main navigation">
+
             <a href="#home">Home</a>
             <a href="#about">About Us</a>
             <a href="#services">Our Services</a>
@@ -1406,20 +1448,16 @@ button:focus-visible {
             <a href="#solutions">ICT Solutions</a>
             <a href="privacy-policy.html">Privacy</a>
             <a href="#contact" class="nav-contact">Contact Us</a>
+
         </nav>
 
     </div>
-</header>
 
-<div class="preparation-notice">
-    Website under preparation. Organization information,
-    proposed services and business contact arrangements
-    are pending confirmation.
-</div>
+</header>
 
 <main>
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 
 <section class="hero" id="home">
 
@@ -1439,21 +1477,23 @@ button:focus-visible {
             </h1>
 
             <p class="hero-description">
-                FLYMODE FLIGHT CENTRE is developing its
-                digital technology presence around mobile
+                FLYMODE FLIGHT CENTRE focuses on mobile
                 application development, software engineering
                 and integrated information and communication
-                technology solutions.
+                technology solutions designed around practical
+                digital requirements.
             </p>
 
             <div class="actions">
+
                 <a class="button" href="#services">
                     Explore Our Services &rarr;
                 </a>
 
-                <a class="button button-outline" href="#about">
-                    Discover FLYMODE
+                <a class="button button-outline" href="#contact">
+                    Contact Our Organization
                 </a>
+
             </div>
 
             <div class="hero-tags">
@@ -1552,24 +1592,31 @@ button:focus-visible {
                             <svg viewBox="0 0 250 105">
 
                                 <defs>
+
                                     <linearGradient id="chartFill"
                                                     x1="0" y1="0"
                                                     x2="0" y2="1">
+
                                         <stop offset="0"
                                               stop-color="#00B8A9"
                                               stop-opacity=".3"/>
+
                                         <stop offset="1"
                                               stop-color="#00B8A9"
                                               stop-opacity="0"/>
+
                                     </linearGradient>
+
                                 </defs>
 
                                 <g stroke="#395670"
                                    stroke-width=".7">
+
                                     <path d="M0 25H250"/>
                                     <path d="M0 50H250"/>
                                     <path d="M0 75H250"/>
                                     <path d="M0 100H250"/>
+
                                 </g>
 
                                 <path d="M0 90L30 72L60 80L95 48L125 59L160 31L190 42L220 20L250 7V105H0Z"
@@ -1685,23 +1732,30 @@ button:focus-visible {
             </h2>
 
             <p class="section-description">
-                FLYMODE FLIGHT CENTRE is establishing a digital
-                technology presence centered on application
-                development and information and communication
-                technology services.
+                FLYMODE FLIGHT CENTRE focuses on digital
+                technology, application development and
+                information and communication technology.
             </p>
 
             <p class="section-description">
-                The proposed business focus brings together
-                mobile application engineering, custom software,
+                Our technology focus brings together mobile
+                application engineering, custom software,
                 connected infrastructure, cloud technologies,
                 ICT security and technical assistance.
             </p>
 
             <p class="section-description">
                 Our guiding objectives emphasize practical
-                functionality, accessible technology, responsible
-                innovation and dependable digital experiences.
+                functionality, accessible technology,
+                responsible innovation and dependable
+                digital experiences.
+            </p>
+
+            <p class="section-description">
+                We aim to support individuals and organizations
+                through thoughtful software design, effective
+                technology planning and continuous digital
+                improvement.
             </p>
 
             <div class="actions">
@@ -1770,10 +1824,12 @@ button:focus-visible {
                 </g>
 
                 <g fill="#00B8A9">
+
                     <circle cx="140" cy="87" r="4"/>
                     <circle cx="300" cy="87" r="4"/>
                     <circle cx="140" cy="154" r="4"/>
                     <circle cx="300" cy="154" r="4"/>
+
                 </g>
 
             </svg>
@@ -1788,17 +1844,32 @@ button:focus-visible {
                 </div>
 
                 <div class="profile-row">
-                    <span>Proposed business focus</span>
+                    <span>Business focus</span>
                     <strong>Application Development &amp; ICT</strong>
                 </div>
 
                 <div class="profile-row">
+
                     <span>Corporate website</span>
+
                     <strong>
                         <a href="https://flymodeflightcentre.site/">
                             flymodeflightcentre.site
                         </a>
                     </strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Business email</span>
+
+                    <strong>
+                        <a href="mailto:contact@flymodeflightcentre.site">
+                            contact@flymodeflightcentre.site
+                        </a>
+                    </strong>
+
                 </div>
 
             </div>
@@ -1817,7 +1888,9 @@ button:focus-visible {
 
         <div class="center-heading">
 
-            <div class="eyebrow">Core Business Divisions</div>
+            <div class="eyebrow">
+                Core Business Divisions
+            </div>
 
             <h2 class="section-title">
                 Two technology areas.
@@ -1827,8 +1900,9 @@ button:focus-visible {
             </h2>
 
             <p class="section-description">
-                Our proposed technology service areas are
-                organized into two complementary divisions.
+                Our technology focus is organized into
+                two complementary areas covering software
+                development and integrated ICT solutions.
             </p>
 
         </div>
@@ -1837,7 +1911,9 @@ button:focus-visible {
 
             <article class="division division-blue">
 
-                <div class="division-label">DIVISION 01</div>
+                <div class="division-label">
+                    DIVISION 01
+                </div>
 
                 <h3>
                     Application Development &amp;
@@ -1845,9 +1921,9 @@ button:focus-visible {
                 </h3>
 
                 <p>
-                    Creating digital products, mobile
-                    applications and software solutions
-                    around practical user requirements,
+                    Digital products, mobile applications
+                    and software solutions centered on
+                    practical user requirements,
                     functionality and quality.
                 </p>
 
@@ -1859,7 +1935,9 @@ button:focus-visible {
 
             <article class="division division-navy">
 
-                <div class="division-label">DIVISION 02</div>
+                <div class="division-label">
+                    DIVISION 02
+                </div>
 
                 <h3>
                     Information &amp;
@@ -1868,8 +1946,8 @@ button:focus-visible {
 
                 <p>
                     Technology infrastructure, connected
-                    systems, cloud solutions, security
-                    considerations and technical support.
+                    systems, cloud solutions, information
+                    security and technical support.
                 </p>
 
                 <a href="#ict-infrastructure">
@@ -1892,7 +1970,9 @@ button:focus-visible {
 
         <div class="center-heading">
 
-            <div class="eyebrow">Technology Service Areas</div>
+            <div class="eyebrow">
+                Technology Service Areas
+            </div>
 
             <h2 class="section-title">
                 Digital solutions
@@ -1902,10 +1982,10 @@ button:focus-visible {
             </h2>
 
             <p class="section-description">
-                Explore the proposed application development
-                and ICT capabilities of FLYMODE FLIGHT CENTRE.
-                Specific service availability is subject
-                to organization confirmation.
+                Explore our application development and
+                ICT focus areas. Specific project scope,
+                service availability and technical requirements
+                are confirmed through direct consultation.
             </p>
 
         </div>
@@ -1920,10 +2000,14 @@ button:focus-visible {
 
                     <div class="service-icon">
 
-                        <svg viewBox="0 0 24 24">
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
                             <rect x="6" y="2" width="12"
                                   height="20" rx="3"/>
+
                             <path d="M10 18h4M10 5h4"/>
+
                         </svg>
 
                     </div>
@@ -1935,9 +2019,9 @@ button:focus-visible {
                 <h3>Mobile Application Development</h3>
 
                 <p>
-                    Development of mobile digital products
-                    with attention to usability, functionality,
-                    performance and accessibility.
+                    Mobile digital products with attention
+                    to usability, functionality, performance,
+                    accessibility and user experience.
                 </p>
 
                 <ul>
@@ -1949,6 +2033,11 @@ button:focus-visible {
                     <li>Application deployment and maintenance</li>
                 </ul>
 
+                <a class="service-link"
+                   href="mailto:contact@flymodeflightcentre.site?subject=Mobile%20Application%20Development%20Enquiry">
+                    Application Development Enquiry &rarr;
+                </a>
+
             </article>
 
             <!-- SERVICE 02 -->
@@ -1959,10 +2048,13 @@ button:focus-visible {
 
                     <div class="service-icon">
 
-                        <svg viewBox="0 0 24 24">
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
                             <path d="M8 6l-6 6 6 6"/>
                             <path d="M16 6l6 6-6 6"/>
                             <path d="M14 3l-4 18"/>
+
                         </svg>
 
                     </div>
@@ -1975,8 +2067,8 @@ button:focus-visible {
 
                 <p>
                     Software solutions designed around
-                    defined technical requirements and
-                    operational needs.
+                    defined technical requirements,
+                    business processes and operational needs.
                 </p>
 
                 <ul>
@@ -1988,6 +2080,11 @@ button:focus-visible {
                     <li>Workflow automation</li>
                 </ul>
 
+                <a class="service-link"
+                   href="mailto:contact@flymodeflightcentre.site?subject=Software%20Engineering%20Enquiry">
+                    Software Engineering Enquiry &rarr;
+                </a>
+
             </article>
 
             <!-- SERVICE 03 -->
@@ -1998,14 +2095,20 @@ button:focus-visible {
 
                     <div class="service-icon">
 
-                        <svg viewBox="0 0 24 24">
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
                             <rect x="9" y="2" width="6"
                                   height="6" rx="1"/>
+
                             <rect x="2" y="16" width="6"
                                   height="6" rx="1"/>
+
                             <rect x="16" y="16" width="6"
                                   height="6" rx="1"/>
+
                             <path d="M12 8v4H5v4M12 12h7v4"/>
+
                         </svg>
 
                     </div>
@@ -2018,8 +2121,8 @@ button:focus-visible {
 
                 <p>
                     Connected technology environments
-                    designed to support communication,
-                    digital operations and system connectivity.
+                    supporting communication, digital
+                    operations and system connectivity.
                 </p>
 
                 <ul>
@@ -2031,6 +2134,11 @@ button:focus-visible {
                     <li>Infrastructure maintenance</li>
                 </ul>
 
+                <a class="service-link"
+                   href="mailto:contact@flymodeflightcentre.site?subject=ICT%20Infrastructure%20Enquiry">
+                    Infrastructure Enquiry &rarr;
+                </a>
+
             </article>
 
             <!-- SERVICE 04 -->
@@ -2041,11 +2149,15 @@ button:focus-visible {
 
                     <div class="service-icon">
 
-                        <svg viewBox="0 0 24 24">
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
                             <path d="M6 19a5 5 0 110-10
                                      7 7 0 0113-1
                                      5.5 5.5 0 01-.5 11Z"/>
+
                             <path d="M12 11v6M9 14l3 3 3-3"/>
+
                         </svg>
 
                     </div>
@@ -2071,6 +2183,11 @@ button:focus-visible {
                     <li>Digital workflow improvement</li>
                 </ul>
 
+                <a class="service-link"
+                   href="mailto:contact@flymodeflightcentre.site?subject=Cloud%20and%20Digital%20Solutions%20Enquiry">
+                    Cloud Solutions Enquiry &rarr;
+                </a>
+
             </article>
 
             <!-- SERVICE 05 -->
@@ -2081,11 +2198,15 @@ button:focus-visible {
 
                     <div class="service-icon">
 
-                        <svg viewBox="0 0 24 24">
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
                             <path d="M12 2l9 4v6
                                      c0 5-4 8-9 10
                                      -5-2-9-5-9-10V6Z"/>
+
                             <path d="M8 12l3 3 5-6"/>
+
                         </svg>
 
                     </div>
@@ -2111,6 +2232,11 @@ button:focus-visible {
                     <li>Security-focused maintenance</li>
                 </ul>
 
+                <a class="service-link"
+                   href="mailto:contact@flymodeflightcentre.site?subject=ICT%20Security%20Enquiry">
+                    Security Solutions Enquiry &rarr;
+                </a>
+
             </article>
 
             <!-- SERVICE 06 -->
@@ -2121,13 +2247,19 @@ button:focus-visible {
 
                     <div class="service-icon">
 
-                        <svg viewBox="0 0 24 24">
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
                             <path d="M3 13v-2a9 9 0 0118 0v2"/>
+
                             <rect x="2" y="12" width="5"
                                   height="7" rx="2"/>
+
                             <rect x="17" y="12" width="5"
                                   height="7" rx="2"/>
+
                             <path d="M19 19q0 3-7 3"/>
+
                         </svg>
 
                     </div>
@@ -2140,8 +2272,8 @@ button:focus-visible {
 
                 <p>
                     Technology guidance and practical
-                    assistance in addressing software,
-                    hardware and system requirements.
+                    assistance with software, hardware,
+                    infrastructure and system requirements.
                 </p>
 
                 <ul>
@@ -2153,6 +2285,11 @@ button:focus-visible {
                     <li>Technical user support</li>
                 </ul>
 
+                <a class="service-link"
+                   href="mailto:contact@flymodeflightcentre.site?subject=ICT%20Technical%20Support%20Enquiry">
+                    Contact Technical Support &rarr;
+                </a>
+
             </article>
 
         </div>
@@ -2161,7 +2298,7 @@ button:focus-visible {
 
 </section>
 
-<!-- APPLICATION DEVELOPMENT LIFECYCLE -->
+<!-- DEVELOPMENT LIFECYCLE -->
 
 <section class="process section-padding" id="process">
 
@@ -2286,16 +2423,17 @@ button:focus-visible {
             </p>
 
             <p class="section-description">
-                Our proposed ICT focus considers how these
-                components can work together to support
-                communication, digital operations and
-                practical technology requirements.
+                Our ICT focus considers how these components
+                work together to support communication,
+                digital operations, information management
+                and practical technology requirements.
             </p>
 
             <div class="actions">
 
-                <a class="button" href="#contact">
-                    Contact Information &rarr;
+                <a class="button"
+                   href="mailto:contact@flymodeflightcentre.site?subject=ICT%20Solutions%20Consultation">
+                    Discuss ICT Requirements &rarr;
                 </a>
 
             </div>
@@ -2309,6 +2447,7 @@ button:focus-visible {
                 <div class="solution-icon">&#9670;</div>
 
                 <div>
+
                     <h3>Connected Infrastructure</h3>
 
                     <p>
@@ -2316,6 +2455,7 @@ button:focus-visible {
                         support connectivity and coordinated
                         digital operations.
                     </p>
+
                 </div>
 
             </article>
@@ -2325,13 +2465,15 @@ button:focus-visible {
                 <div class="solution-icon">&#9729;</div>
 
                 <div>
+
                     <h3>Cloud Integration</h3>
 
                     <p>
-                        Considering cloud-based services,
-                        digital accessibility and connected
+                        Cloud-based services, digital
+                        accessibility and connected
                         information resources.
                     </p>
+
                 </div>
 
             </article>
@@ -2341,6 +2483,7 @@ button:focus-visible {
                 <div class="solution-icon">&#10003;</div>
 
                 <div>
+
                     <h3>Responsible Technology</h3>
 
                     <p>
@@ -2348,6 +2491,7 @@ button:focus-visible {
                         privacy considerations and secure
                         technology practices.
                     </p>
+
                 </div>
 
             </article>
@@ -2357,13 +2501,15 @@ button:focus-visible {
                 <div class="solution-icon">&#9881;</div>
 
                 <div>
+
                     <h3>System Improvement</h3>
 
                     <p>
-                        Identifying opportunities to
-                        improve software functionality,
-                        system usability and maintenance.
+                        Identifying opportunities to improve
+                        software functionality, system
+                        usability and maintenance.
                     </p>
+
                 </div>
 
             </article>
@@ -2382,7 +2528,9 @@ button:focus-visible {
 
         <div class="center-heading">
 
-            <div class="eyebrow">Our Guiding Principles</div>
+            <div class="eyebrow">
+                Our Guiding Principles
+            </div>
 
             <h2 class="section-title">
                 Technology with
@@ -2459,7 +2607,9 @@ button:focus-visible {
 
         <div>
 
-            <div class="eyebrow">Connect With FLYMODE</div>
+            <div class="eyebrow">
+                Connect With FLYMODE
+            </div>
 
             <h2 class="section-title">
                 Let's explore the
@@ -2469,10 +2619,17 @@ button:focus-visible {
             </h2>
 
             <p class="section-description">
-                FLYMODE FLIGHT CENTRE is preparing its
-                business communication channels for
-                application development, software and
-                information technology enquiries.
+                Contact FLYMODE FLIGHT CENTRE to discuss
+                mobile application development, software
+                engineering, ICT infrastructure, digital
+                solutions and technical support requirements.
+            </p>
+
+            <p class="section-description">
+                Our published business email provides a
+                contact channel for general enquiries,
+                development discussions, technical support
+                and privacy-related correspondence.
             </p>
 
             <div class="actions">
@@ -2507,11 +2664,15 @@ button:focus-visible {
             </div>
 
             <div class="contact-label">
-                Proposed business email
+                Business and support email
             </div>
 
             <div class="contact-value">
-                contact@flymodeflightcentre.site
+
+                <a href="mailto:contact@flymodeflightcentre.site">
+                    contact@flymodeflightcentre.site
+                </a>
+
             </div>
 
             <div class="contact-label">
@@ -2522,11 +2683,36 @@ button:focus-visible {
                 Application Development &amp; ICT Solutions
             </div>
 
+            <div class="contact-actions">
+
+                <a class="button"
+                   href="mailto:contact@flymodeflightcentre.site?subject=General%20Business%20Enquiry">
+                    Send Business Enquiry &rarr;
+                </a>
+
+                <a class="button button-outline"
+                   href="mailto:contact@flymodeflightcentre.site?subject=Application%20Development%20Enquiry">
+                    Application Development Enquiry
+                </a>
+
+                <a class="button button-outline"
+                   href="mailto:contact@flymodeflightcentre.site?subject=ICT%20Technical%20Support">
+                    ICT Technical Support
+                </a>
+
+                <a class="button button-outline"
+                   href="mailto:contact@flymodeflightcentre.site?subject=Privacy%20Enquiry">
+                    Privacy Enquiries
+                </a>
+
+            </div>
+
             <p class="contact-note">
-                Business contact arrangements are currently
-                being prepared. The proposed email address
-                will be activated following successful
-                mailbox creation and testing.
+                Please include a brief description of your
+                enquiry and relevant technical requirements.
+                Do not send passwords, authentication codes
+                or sensitive credentials through general
+                business correspondence.
             </p>
 
         </div>
@@ -2565,10 +2751,15 @@ button:focus-visible {
                     </svg>
 
                     <div>
-                        <div class="brand-title">FLYMODE</div>
+
+                        <div class="brand-title">
+                            FLYMODE
+                        </div>
+
                         <div class="brand-subtitle">
                             FLIGHT CENTRE
                         </div>
+
                     </div>
 
                 </a>
@@ -2577,6 +2768,14 @@ button:focus-visible {
                     Application development, software
                     engineering and integrated information
                     and communication technology solutions.
+                </p>
+
+                <p style="margin-top:15px;overflow-wrap:anywhere;">
+
+                    <a href="mailto:contact@flymodeflightcentre.site">
+                        contact@flymodeflightcentre.site
+                    </a>
+
                 </p>
 
             </div>
@@ -2614,6 +2813,18 @@ button:focus-visible {
                         Contact Information
                     </a>
 
+                    <a href="mailto:contact@flymodeflightcentre.site?subject=Business%20Enquiry">
+                        Business Enquiries
+                    </a>
+
+                    <a href="mailto:contact@flymodeflightcentre.site?subject=Technical%20Support">
+                        Technical Support
+                    </a>
+
+                    <a href="mailto:contact@flymodeflightcentre.site?subject=Privacy%20Enquiry">
+                        Privacy Enquiries
+                    </a>
+
                     <a href="https://flymodeflightcentre.site/">
                         flymodeflightcentre.site
                     </a>
@@ -2646,27 +2857,55 @@ button:focus-visible {
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
-const navigation = document.getElementById("navigation");
-const menuButton = document.querySelector(".menu-toggle");
+const navigation =
+    document.getElementById("navigation");
+
+const menuButton =
+    document.querySelector(".menu-toggle");
 
 function toggleMenu() {
-    const isOpen = navigation.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", String(isOpen));
+
+    const isOpen =
+        navigation.classList.toggle("open");
+
+    menuButton.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
+
 }
 
 function closeMenu() {
+
     navigation.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
+
+    menuButton.setAttribute(
+        "aria-expanded",
+        "false"
+    );
+
 }
 
 navigation.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", closeMenu);
+
+    link.addEventListener("click",closeMenu);
+
 });
 
-document.addEventListener("keydown", event => {
-    if (event.key === "Escape") {
+document.addEventListener("keydown",event => {
+
+    if(event.key === "Escape") {
         closeMenu();
     }
+
+});
+
+window.addEventListener("resize",() => {
+
+    if(window.innerWidth > 1050) {
+        closeMenu();
+    }
+
 });
 
 </script>
